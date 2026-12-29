@@ -10,7 +10,7 @@ function App() {
 
   const [language, setLanguage] = useState(0) //0 es español, 1 es inglés
   const [theme, setTheme] = useState(0) //0 es oscuro, 1 es claro
-  const [actualView, setActualView] = useState(0) //0 es Sobre mí, 1 es Proyectos y 2 es Contacto
+  const [, setActualView] = useState(0) //0 es Sobre mí, 1 es Proyectos y 2 es Contacto
 
   function scrollToSection(sectionId: string) {
     document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
