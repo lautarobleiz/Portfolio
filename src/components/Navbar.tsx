@@ -6,11 +6,10 @@ interface NavbarProps extends props {
     onNavigate: (id: number) => void
 }
 
-// id 1-3: navegan a una sección. id 4 y 5: acciones (idioma y tema).
+// id 1-2: navegan a una sección. id 3 y 4: idioma y tema respectivamente.
 const navItems = [
     { id: 1, icon: <User size={18}/>, es: 'Sobre mí', en: 'About me' },
-    { id: 2, icon: <FolderGit2 size={18}/>, es: 'Proyectos', en: 'Projects' },
-    { id: 3, icon: <MailIcon size={18}/>, es: 'Contacto', en: 'Contact' },
+    { id: 2, icon: <FolderGit2 size={18}/>, es: 'Proyectos', en: 'Projects' }
 ]
 
 export default function Navbar({ theme, language, onNavigate }: NavbarProps) {
@@ -21,20 +20,20 @@ export default function Navbar({ theme, language, onNavigate }: NavbarProps) {
     return (
         <nav
             id="navbar-container"
-            className={`fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 backdrop-blur ${
-                theme == 0
-                    ? 'bg-gray-900/80 text-gray-200'
-                    : 'bg-gray-100/80 text-mist-700'
+            className={`fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 backdrop-blur-md border ${
+            theme === 0
+                ? 'bg-gray-800/60 border-white/10 text-white'
+                : 'bg-gray-300/60 border-gray-300/30 text-mist-800'
             }`}
         >
             <div className="flex items-center gap-2">
-                <a href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={item}>
+                <a href="https://www.linkedin.com/in/lautaro-francisco-bleiz-782675205/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={item}>
                     <FaLinkedin size={24}/>
                 </a>
-                <a href="https://github.com/TU-USUARIO" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={item}>
+                <a href="https://github.com/lautarobleiz" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={item}>
                     <FaGithub size={24}/>
                 </a>
-                <a href="mailto:TU-MAIL@ejemplo.com" aria-label="Email" className={item}>
+                <a href="mailto:lautarobleiz@gmail.com" aria-label="Email" className={item}>
                     <MailIcon size={24}/>
                 </a>
             </div>
@@ -47,12 +46,12 @@ export default function Navbar({ theme, language, onNavigate }: NavbarProps) {
                     </button>
                 ))}
 
-                <button type="button" onClick={() => onNavigate(4)} className={item}>
+                <button type="button" onClick={() => onNavigate(3)} className={item}>
                     <LanguagesIcon size={18}/>
                     {language == 0 ? 'English' : 'Español'}
                 </button>
 
-                <button type="button" onClick={() => onNavigate(5)} className={item}>
+                <button type="button" onClick={() => onNavigate(4)} className={item}>
                     <SunMoon size={18}/>
                     {language == 0 ? 'Cambiar tema' : 'Toggle theme'}
                 </button>

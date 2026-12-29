@@ -1,6 +1,9 @@
 import { TextEffect } from '../components/motion-primitives/text-effect'
 import { InView } from '../components/motion-primitives/in-view'
-import { ExternalLink, Code } from 'lucide-react'
+import { ExternalLink } from 'lucide-react'
+import { FaGithub } from 'react-icons/fa'
+
+
 
 type ProjectsProps = { theme: number; language: number }
 
@@ -12,7 +15,6 @@ type Project = {
     demo?: string
 }
 
-// Los textos son un borrador: ajustalos y cargá los links reales.
 const projects: Project[] = [
     {
         title: 'Tiempo Extra',
@@ -21,7 +23,7 @@ const projects: Project[] = [
             en: 'A website where you can check standings, fixtures, tournaments and matches from the top leagues around the world.',
         },
         stack: ['React', 'TypeScript', 'Node', 'PostgreSQL'],
-        repo: '#',
+        repo: 'https://github.com/lautarobleiz/Tiempo-Extra',
         demo: '#',
     },
 ]
@@ -44,7 +46,6 @@ export default function Projects({ theme, language }: ProjectsProps) {
     return (
         <div id="projects-section" className="flex min-h-screen flex-col items-center justify-center gap-10 px-6 pb-24 pt-12">
 
-            {/* Título */}
             <div className="flex flex-col items-center text-center">
                 <TextEffect className={`font-bebas text-8xl font-bold ${text}`} per="line" preset='slide' delay={0.1} speedSegment={0.9}>
                     {language == 0 ? 'Proyectos' : 'Projects'}
@@ -54,7 +55,6 @@ export default function Projects({ theme, language }: ProjectsProps) {
                 </TextEffect>
             </div>
 
-            {/* Grilla de tarjetas */}
             <div className="grid w-full max-w-5xl gap-6 md:grid-cols-2">
                 {projects.map((project, i) => (
                     <InView
@@ -72,7 +72,6 @@ export default function Projects({ theme, language }: ProjectsProps) {
                                 {language == 0 ? project.description.es : project.description.en}
                             </p>
 
-                            {/* Tecnologías */}
                             <div className="flex flex-wrap gap-2">
                                 {project.stack.map((tech) => (
                                     <span key={tech} className={`rounded-full px-3 py-1 text-sm ${chip}`}>
@@ -81,18 +80,17 @@ export default function Projects({ theme, language }: ProjectsProps) {
                                 ))}
                             </div>
 
-                            {/* Links */}
                             <div className="flex gap-6 pt-2">
                                 {project.repo && (
                                     <a href={project.repo} target="_blank" rel="noreferrer" className={`flex items-center gap-2 font-bebas text-xl transition ${link}`}>
-                                        <Code size={20} />
+                                        <FaGithub size={20} />
                                         {language == 0 ? 'Código' : 'Code'}
                                     </a>
                                 )}
                                 {project.demo && (
                                     <a href={project.demo} target="_blank" rel="noreferrer" className={`flex items-center gap-2 font-bebas text-xl transition ${link}`}>
                                         <ExternalLink size={20} />
-                                        Demo
+                                        {language == 0 ? 'Visitar' : 'Visit'}
                                     </a>
                                 )}
                             </div>

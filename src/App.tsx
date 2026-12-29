@@ -3,7 +3,7 @@ import About from './views/About'
 import Navbar from './components/Navbar'
 import Projects from './views/Projects'
 import ScrollToTop from './components/ScrollToTop'
-
+import { HeroHighlight } from './components/ui/hero-highlight'
 
 
 function App() {
@@ -26,27 +26,27 @@ function App() {
         setActualView(1);
         scrollToSection('projects-section');
         break;
-      case 3: 
-        setActualView(2);
-        scrollToSection('contact-section');
-        break;
-      case 4:
+      case 3:
         (language == 0) ? setLanguage(1) : setLanguage(0);
         break;
-      case 5:
+      case 4:
         (theme == 0) ? setTheme(1) : setTheme(0);
         break;
     }
   }
 
+  
   return (
-    <div id="main-container-app" className={`min-h-screen w-full ${theme == 0 ? 'bg-gray-900' : 'bg-gray-100'}`}>
-      <Navbar theme={theme} language={language} onNavigate={handleClick} />
-      <ScrollToTop theme={theme} language={language} />
-      <About theme={theme} language={language} />
-      <Projects theme={theme} language={language} />
+    <div id="main-container-app" className={`min-h-screen w-full ${theme === 0 ? 'bg-gray-900' : 'bg-gray-100'}`}>
+      <HeroHighlight theme={theme} containerClassName="h-auto min-h-screen" className="w-full">
+        <Navbar theme={theme} language={language} onNavigate={handleClick} />
+        <ScrollToTop theme={theme} language={language} />
+        <About theme={theme} language={language} />
+        <Projects theme={theme} language={language} />
+      </HeroHighlight>
     </div>
   )
+
 }
 
 export default App
