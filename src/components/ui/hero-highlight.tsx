@@ -46,7 +46,7 @@ export const HeroHighlight = ({
   return (
     <div
       className={cn(
-        "group relative flex h-[40rem] w-full items-center justify-center",
+        "group relative flex h-160w-full items-center justify-center",
         containerClassName,
       )}
       onMouseMove={handleMouseMove}
@@ -92,7 +92,7 @@ export const Highlight = ({
         display: "inline",
       }}
       className={cn(
-        "relative inline-block rounded-lg bg-gradient-to-r px-1 pb-1",
+        "relative inline-block rounded-lg bg-linear-to-r px-1 pb-1",
         theme == 0 ? "from-[#38BDF8] to-[#2563EB]" : "from-[#A8CDB1] to-[#78A98D]",
         className,
       )}
