@@ -23,7 +23,7 @@ const projects: Project[] = [
             es: 'Sitio web en el cual podés consultar tablas de posiciones, fixtures, torneos y partidos de las ligas más importantes del mundo.',
             en: 'A website where you can check standings, fixtures, tournaments and matches from the top leagues around the world.',
         },
-        stack: ['React', 'TypeScript', 'Node', 'PostgreSQL'],
+        stack: ['React', 'Vite', 'TypeScript', 'Node.js', 'REST API', 'Tailwind CSS', 'Shadcn/ui', 'Daisy UI', 'Motion Primitives'],
         repo: 'https://github.com/lautarobleiz/Tiempo-Extra',
         demo: '#',
     },
@@ -52,7 +52,7 @@ export default function Projects({ theme, language }: ProjectsProps) {
                     {language == 0 ? 'Proyectos' : 'Projects'}
                 </TextEffect>
                 <TextEffect className={`font-bebas text-4xl ${accent}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
-                    {language == 0 ? 'Algunos de mis trabajos' : 'Some of my work'}
+                    {language == 0 ? 'Trabajos realizados / en proceso' : 'Some of my work'}
                 </TextEffect>
             </div>
 
