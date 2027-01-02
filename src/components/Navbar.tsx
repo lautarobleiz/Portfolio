@@ -1,5 +1,5 @@
 import type { props } from "@/lib/shared"
-import { User, FolderGit2, Mail as MailIcon, LanguagesIcon, SunMoon } from 'lucide-react'
+import { User, FolderGit2, BriefcaseBusiness, Mail as MailIcon, LanguagesIcon, SunMoon } from 'lucide-react'
 import { FaLinkedin, FaGithub } from 'react-icons/fa'
 import { Fragment } from "react"
 
@@ -10,7 +10,7 @@ interface NavbarProps extends props {
 // id 1-2: navegan a una sección. id 3 y 4: idioma y tema respectivamente.
 const navItems = [
     { id: 1, icon: <User size={18}/>, es: 'Sobre mí', en: 'About me' },
-    { id: 2, icon: <FolderGit2 size={18}/>, es: 'Experiencia', en: 'Experience' },
+    { id: 2, icon: <BriefcaseBusiness size={18}/>, es: 'Experiencia', en: 'Experience' },
     { id: 3, icon: <FolderGit2 size={18}/>, es: 'Proyectos', en: 'Projects' },
     { id: 4, icon: <LanguagesIcon size={18}/>, es: 'English', en: 'Español' },
     { id: 5, icon: <SunMoon size={18}/>, es: 'Cambiar tema', en: 'Change theme' },
