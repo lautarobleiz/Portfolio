@@ -33,26 +33,26 @@ export default function Projects({ theme, language }: ProjectsProps) {
     const dark = theme == 0
 
     const text = dark ? 'text-gray-200' : 'text-mist-700'
-    const accent = dark ? 'text-amber-600' : 'text-emerald-700'
+    const accent = dark ? 'text-purple-400' : 'text-cyan-600'
     const card = dark
-        ? 'bg-gray-800 border-gray-700 hover:border-amber-600'
-        : 'bg-gray-200 border-gray-300 hover:border-emerald-700'
+        ? 'bg-gray-800 border-gray-700 hover:border-purple-400/50'
+        : 'bg-gray-200 border-gray-300 hover:border-cyan-600/60'
     const chip = dark
-        ? 'bg-gray-700 text-amber-300'
+        ? 'bg-gray-700 text-amber-400'
         : 'bg-gray-300 text-pink-700'
     const link = dark
-        ? 'text-amber-600 hover:text-amber-500'
-        : 'text-emerald-700 hover:text-emerald-600'
+        ? 'text-purple-400 hover:text-purple-300'
+        : 'text-cyan-600 hover:text-cyan-700'
 
     return (
-        <div id="projects-section" className="flex min-h-screen flex-col items-center justify-center gap-10 px-6 pb-24 pt-12">
+        <div id="projects-section" className="flex min-h-screen flex-col items-center justify-center gap-10 pt-12">
 
             <div className="flex flex-col items-center text-center mb-9">
                 <TextEffect className={`font-bebas text-8xl font-bold ${text}`} per="line" preset='slide' delay={0.1} speedSegment={0.9}>
                     {language == 0 ? 'Proyectos' : 'Projects'}
                 </TextEffect>
                 <TextEffect className={`font-bebas text-4xl ${accent}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
-                    {language == 0 ? 'Trabajos realizados / en proceso' : 'Some of my work'}
+                    {language == 0 ? 'Realizados y en proceso' : 'Some of my work'}
                 </TextEffect>
             </div>
 

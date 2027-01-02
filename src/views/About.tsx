@@ -4,20 +4,20 @@ import profile_photo from '../assets/profile_photo.jpeg'
 
 export default function About({ theme, language }: { theme: number; language: number }) {
     return (
-        <div id="about-section" className="flex min-h-screen flex-col items-center justify-center px-6 pb-24">
+        <div id="about-section" className="flex min-h-screen flex-col items-center justify-center">
             <div className="flex w-full max-w-5xl flex-col items-center gap-10 md:flex-row md:gap-16">
 
                 {/* Columna de texto: título, rol y descripción */}
                 <div className="flex flex-1 flex-col gap-4 text-left">
-                    <TextEffect className={`font-bebas text-6xl font-bold md:text-7xl ${theme == 0 ? 'text-gray-200' : 'text-mist-700'}`} per="line" preset='slide' delay={0.1} speedSegment={0.9}>
+                    <TextEffect className={`font-bebas text-8xl font-bold md:text-7xl ${theme == 0 ? 'text-gray-200' : 'text-mist-700'}`} per="line" preset='slide' delay={0.1} speedSegment={0.9}>
                         Lautaro Francisco Bleiz
                     </TextEffect>
                     {language == 0 ?
-                    <TextEffect className={`font-bebas text-4xl ${theme == 0 ? 'text-amber-600' : 'text-emerald-700'}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
+                    <TextEffect className={`font-bebas text-4xl ${theme == 0 ? 'text-purple-400' : 'text-cyan-600'}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
                         Desarrollador Web Full Stack
                     </TextEffect>
                     :
-                    <TextEffect className={`font-bebas text-4xl ${theme == 0 ? 'text-amber-600' : 'text-emerald-700'}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
+                    <TextEffect className={`font-bebas text-4xl ${theme == 0 ? 'text-purple-400' : 'text-cyan-600'}`} per="line" preset='slide' delay={0.4} speedSegment={0.9}>
                         Full Stack Web Developer
                     </TextEffect>}
 
@@ -52,7 +52,7 @@ export default function About({ theme, language }: { theme: number; language: nu
                             visible: { opacity: 1, y: 0 },
                         }}
                         transition={{ duration: 0.5, delay: 0 }}>
-                        <img src={profile_photo} alt="profile_photo" className={`h-56 w-56 rounded-full border-2 object-cover md:h-60 md:w-60 ${theme == 0 ? 'border-amber-600' : 'border-emerald-700'}`}/>
+                        <img src={profile_photo} alt="profile_photo" className={`h-56 w-56 rounded-full border-2 object-cover md:h-60 md:w-60 ${theme == 0 ? 'border-white/60' : 'border-mist-700/60'}`}/>
                     </InView>
                 </div>
 

@@ -19,8 +19,8 @@ export default function ScrollToTop({ theme, language }: props) {
     }
 
     const colors = theme == 0
-        ? 'bg-gray-800 border-amber-600 text-amber-600 hover:bg-amber-600 hover:text-gray-900'
-        : 'bg-white border-emerald-700 text-emerald-700 hover:bg-emerald-700 hover:text-white'
+        ? 'bg-gray-800 border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-gray-900'
+        : 'bg-white border-cyan-600 text-cyan-600 hover:bg-cyan-600 hover:text-white'
 
     return (
         <div className="pointer-events-none fixed left-0 top-20 z-40 flex w-full justify-center">

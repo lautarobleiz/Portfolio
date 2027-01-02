@@ -9,8 +9,8 @@ const dotPattern = (color: string) =>
 
 // base: color de los puntos en reposo. hover: color de los puntos cerca del mouse
 const palettes = {
-  dark: { base: "#1F2937", hover: "#D97706" },  // gray-800 sobre tu fondo gray-900
-  light: { base: "#DBDEE3", hover: "#059669" }, // gray-200 sobre tu fondo gray-100
+  dark: { base: "#1F2937", hover: "#A855F7" },  // gray-800 sobre tu fondo gray-900
+  light: { base: "#DBDEE3", hover: "#0891B2" }, // gray-200 sobre tu fondo gray-100
 };
 
 export const HeroHighlight = ({
